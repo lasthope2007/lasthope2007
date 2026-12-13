@@ -46,7 +46,7 @@ I enjoy turning ideas into useful digital products, exploring AI-powered workflo
 
   **Tools & Platforms**
 
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel, vscode&theme=dark" alt="Git, GitHub, Docker, Vercel, Visual Studio Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode&theme=dark" alt="Git, GitHub, Docker, Vercel, Visual Studio Code" />
 
 </div>
 
@@ -77,5 +77,5 @@ A few public repositories that represent the kinds of things I like building:
 > Build with curiosity. Understand the fundamentals. Improve through iteration.
 
 <div align="center">
-  <sub>Designed with intention · Built in public · Always learning</sub>
+  <sub>Designed with intention · Always learning</sub>
 </div>
