@@ -8,6 +8,10 @@
 
   <br />
 
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=D4D4D8&center=true&vCenter=true&width=650&lines=Vibe+Coder;Exploring+Artificial+Intelligence;Building+Real-World+Software;Learning+%E2%80%A2+Building+%E2%80%A2+Improving" alt="Animated introduction" />
+
+  <br />
+
   <a href="https://github.com/lasthope2007">
     <img src="https://img.shields.io/badge/GitHub-lasthope2007-18181b?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
@@ -72,10 +76,18 @@ A few public repositories that represent the kinds of things I like building:
   <img src="https://streak-stats.demolab.com?user=lasthope2007&hide_border=true&background=0D1117&ring=D4D4D8&fire=F4F4F5&currStreakLabel=F4F4F5&sideLabels=A1A1AA&dates=71717A&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
 </div>
 
+## Contribution activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/lasthope2007/lasthope2007/output/github-contribution-grid-snake.svg" alt="Animated contribution graph snake" width="100%" />
+</div>
+
 ## Current mindset
 
 > Build with curiosity. Understand the fundamentals. Improve through iteration.
 
 <div align="center">
   <sub>Designed with intention · Always learning</sub>
+  <br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090b10,100:27272a&height=110&section=footer" alt="Animated monochrome footer" width="100%" />
 </div>
