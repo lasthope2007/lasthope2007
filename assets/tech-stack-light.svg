@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+  <title id="t">Technology stack module map</title>
+  <desc id="d">Six practice modules of the stack: AI, backend, full-stack web, architecture, automation, product.</desc>
+  <style>
+    .m { font-family: ui-monospace,'SFMono-Regular','SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
+    .s { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; }
+  </style>
+  <rect x="1.5" y="1.5" width="897" height="297" fill="none" stroke="#d8dee4" stroke-width="1"/>
+  <path d="M9 16 H23 M16 9 V23" stroke="#8c959f" stroke-width="1" fill="none"/>
+  <path d="M877 16 H891 M884 9 V23" stroke="#8c959f" stroke-width="1" fill="none"/>
+  <path d="M9 284 H23 M16 277 V291" stroke="#8c959f" stroke-width="1" fill="none"/>
+  <path d="M877 284 H891 M884 277 V291" stroke="#8c959f" stroke-width="1" fill="none"/>
+
+  <text class="m" x="40" y="34" font-size="10" letter-spacing="2.5" fill="#57606a">FIG. 03 — MODULE MAP</text>
+  <text class="m" x="860" y="34" font-size="10" letter-spacing="2.5" fill="#57606a" text-anchor="end">SIX PRACTICE MODULES</text>
+  <line x1="40" y1="46" x2="860" y2="46" stroke="#d8dee4" stroke-width="1"/>
+
+  <rect x="40" y="64" width="260" height="92" fill="none" stroke="#d8dee4" stroke-width="1"/>
+  <text class="m" x="54" y="86" font-size="9" letter-spacing="1.5" fill="#8c959f">M-01</text>
+  <text class="m" x="54" y="112" font-size="13" letter-spacing="1" fill="#0d1117">AI &amp; AGENTS</text>
+  <rect x="54" y="146" width="3" height="10" fill="#0d1117" opacity="0.85"/><rect x="63" y="140" width="3" height="16" fill="#0d1117" opacity="0.55"/><rect x="72" y="149" width="3" height="7" fill="#0d1117" opacity="0.7"/><rect x="81" y="143" width="3" height="13" fill="#0d1117" opacity="0.4"/>
+  <rect x="320" y="64" width="260" height="92" fill="none" stroke="#d8dee4" stroke-width="1"/>
+  <text class="m" x="334" y="86" font-size="9" letter-spacing="1.5" fill="#8c959f">M-02</text>
+  <text class="m" x="334" y="112" font-size="13" letter-spacing="1" fill="#0d1117">BACKEND SYSTEMS</text>
+  <rect x="334" y="146" width="3" height="10" fill="#0d1117" opacity="0.85"/><rect x="343" y="140" width="3" height="16" fill="#0d1117" opacity="0.55"/><rect x="352" y="149" width="3" height="7" fill="#0d1117" opacity="0.7"/><rect x="361" y="143" width="3" height="13" fill="#0d1117" opacity="0.4"/>
+  <rect x="600" y="64" width="260" height="92" fill="none" stroke="#d8dee4" stroke-width="1"/>
+  <text class="m" x="614" y="86" font-size="9" letter-spacing="1.5" fill="#8c959f">M-03</text>
+  <text class="m" x="614" y="112" font-size="13" letter-spacing="1" fill="#0d1117">FULL-STACK WEB</text>
+  <rect x="614" y="146" width="3" height="10" fill="#0d1117" opacity="0.85"/><rect x="623" y="140" width="3" height="16" fill="#0d1117" opacity="0.55"/><rect x="632" y="149" width="3" height="7" fill="#0d1117" opacity="0.7"/><rect x="641" y="143" width="3" height="13" fill="#0d1117" opacity="0.4"/>
+  <rect x="40" y="176" width="260" height="92" fill="none" stroke="#d8dee4" stroke-width="1"/>
+  <text class="m" x="54" y="198" font-size="9" letter-spacing="1.5" fill="#8c959f">M-04</text>
+  <text class="m" x="54" y="224" font-size="13" letter-spacing="1" fill="#0d1117">ARCHITECTURE</text>
+  <rect x="54" y="258" width="3" height="10" fill="#0d1117" opacity="0.85"/><rect x="63" y="252" width="3" height="16" fill="#0d1117" opacity="0.55"/><rect x="72" y="261" width="3" height="7" fill="#0d1117" opacity="0.7"/><rect x="81" y="255" width="3" height="13" fill="#0d1117" opacity="0.4"/>
+  <rect x="320" y="176" width="260" height="92" fill="none" stroke="#d8dee4" stroke-width="1"/>
+  <text class="m" x="334" y="198" font-size="9" letter-spacing="1.5" fill="#8c959f">M-05</text>
+  <text class="m" x="334" y="224" font-size="13" letter-spacing="1" fill="#0d1117">AUTOMATION</text>
+  <rect x="334" y="258" width="3" height="10" fill="#0d1117" opacity="0.85"/><rect x="343" y="252" width="3" height="16" fill="#0d1117" opacity="0.55"/><rect x="352" y="261" width="3" height="7" fill="#0d1117" opacity="0.7"/><rect x="361" y="255" width="3" height="13" fill="#0d1117" opacity="0.4"/>
+  <rect x="600" y="176" width="260" height="92" fill="none" stroke="#d8dee4" stroke-width="1"/>
+  <text class="m" x="614" y="198" font-size="9" letter-spacing="1.5" fill="#8c959f">M-06</text>
+  <text class="m" x="614" y="224" font-size="13" letter-spacing="1" fill="#0d1117">DIGITAL PRODUCTS</text>
+  <rect x="614" y="258" width="3" height="10" fill="#0d1117" opacity="0.85"/><rect x="623" y="252" width="3" height="16" fill="#0d1117" opacity="0.55"/><rect x="632" y="261" width="3" height="7" fill="#0d1117" opacity="0.7"/><rect x="641" y="255" width="3" height="13" fill="#0d1117" opacity="0.4"/>
+  <rect x="40" y="64" width="76" height="204" fill="#0d1117" opacity="0.05">
+    <animate attributeName="x" values="40;784;40" dur="16s" repeatCount="indefinite"/>
+  </rect>
+
+  <text class="m" x="40" y="288" font-size="9.5" letter-spacing="2" fill="#8c959f">MAP OF PRACTICE — NOT A TOOL LIST</text>
+  <text class="m" x="860" y="288" font-size="9.5" letter-spacing="2" fill="#8c959f" text-anchor="end">SPECIFICS IN README</text>
+</svg>

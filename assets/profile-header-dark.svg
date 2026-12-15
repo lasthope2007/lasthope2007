@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+  <title id="t">Abdullah Zare — profile hero</title>
+  <desc id="d">Monochrome editorial banner: AZ monogram, name, roles, and a self-typing terminal line.</desc>
+  <style>
+    .m { font-family: ui-monospace,'SFMono-Regular','SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
+    .s { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; }
+  </style>
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1" fill="#30363d"/>
+    </pattern>
+    <clipPath id="typed">
+      <rect x="272" y="214" width="387.0" height="20">
+        <animate attributeName="width" calcMode="discrete" dur="6.209s" repeatCount="indefinite"
+                 values="0.00000;9.00000;18.00000;27.00000;36.00000;45.00000;54.00000;63.00000;72.00000;81.00000;90.00000;99.00000;108.00000;117.00000;126.00000;135.00000;144.00000;153.00000;162.00000;171.00000;180.00000;189.00000;198.00000;207.00000;216.00000;225.00000;234.00000;243.00000;252.00000;261.00000;270.00000;279.00000;288.00000;297.00000;306.00000;315.00000;324.00000;333.00000;342.00000;351.00000;360.00000;369.00000;378.00000;387.00000;378.00000;369.00000;360.00000;351.00000;342.00000;333.00000;324.00000;315.00000;306.00000;297.00000;288.00000;279.00000;270.00000;261.00000;252.00000;243.00000;234.00000;225.00000;216.00000;207.00000;198.00000;189.00000;180.00000;171.00000;162.00000;153.00000;144.00000;135.00000;126.00000;117.00000;108.00000;99.00000;90.00000;81.00000;72.00000;63.00000;54.00000;45.00000;36.00000;27.00000;18.00000;9.00000;0.00000;0.00000" keyTimes="0.00000;0.15220;0.15945;0.16669;0.17394;0.18119;0.18844;0.19568;0.20293;0.21018;0.21743;0.22467;0.23192;0.23917;0.24642;0.25366;0.26091;0.26816;0.27541;0.28265;0.28990;0.29715;0.30440;0.31164;0.31889;0.32614;0.33339;0.34063;0.34788;0.35513;0.36238;0.36962;0.37687;0.38412;0.39137;0.39861;0.40586;0.41311;0.42036;0.42761;0.43485;0.44210;0.44935;0.45660;0.73329;0.73619;0.73909;0.74199;0.74489;0.74779;0.75068;0.75358;0.75648;0.75938;0.76228;0.76518;0.76808;0.77098;0.77388;0.77678;0.77967;0.78257;0.78547;0.78837;0.79127;0.79417;0.79707;0.79997;0.80287;0.80577;0.80866;0.81156;0.81446;0.81736;0.82026;0.82316;0.82606;0.82896;0.83186;0.83476;0.83766;0.84055;0.84345;0.84635;0.84925;0.85215;0.85505;1.00000"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x="16" y="16" width="868" height="288" fill="url(#dots)" opacity="0.5"/>
+  <rect x="1.5" y="1.5" width="897" height="317" fill="none" stroke="#30363d" stroke-width="1"/>
+  <path d="M9 16 H23 M16 9 V23" stroke="#7d8590" stroke-width="1" fill="none"/>
+  <path d="M877 16 H891 M884 9 V23" stroke="#7d8590" stroke-width="1" fill="none"/>
+  <path d="M9 304 H23 M16 297 V311" stroke="#7d8590" stroke-width="1" fill="none"/>
+  <path d="M877 304 H891 M884 297 V311" stroke="#7d8590" stroke-width="1" fill="none"/>
+
+  <circle cx="44" cy="40" r="3" fill="#f0f6fc"/>
+  <circle cx="44" cy="40" r="3" fill="none" stroke="#f0f6fc" stroke-width="1">
+    <animate attributeName="r" values="3;11" dur="2.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text class="m" x="58" y="44" font-size="10" letter-spacing="2.5" fill="#8b949e">AZ / PROFILE</text>
+  <text class="m" x="860" y="44" font-size="10" letter-spacing="2.5" fill="#8b949e" text-anchor="end">LASTHOPE2007 · MAIN</text>
+  <line x1="40" y1="58" x2="860" y2="58" stroke="#30363d" stroke-width="1"/>
+
+  <rect x="40" y="84" width="184" height="184" fill="none" stroke="#30363d" stroke-width="1"/>
+  <path d="M52 96 H60 M56 92 V100" stroke="#7d8590" stroke-width="1" fill="none"/>
+  <path d="M212 96 H204 M208 92 V100" stroke="#7d8590" stroke-width="1" fill="none"/>
+  <path d="M52 256 H60 M56 252 V260" stroke="#7d8590" stroke-width="1" fill="none"/>
+  <path d="M212 256 H204 M208 252 V260" stroke="#7d8590" stroke-width="1" fill="none"/>
+  <text class="m" x="52" y="112" font-size="8.5" letter-spacing="1.5" fill="#7d8590">M.01</text>
+  <text class="m" x="212" y="112" font-size="8.5" letter-spacing="1.5" fill="#7d8590" text-anchor="end">1:1</text>
+  <g transform="translate(42.9 8.6) scale(1.35)">
+    <path d="M8 152 L34 96 L60 152 M20.5 125 H47.5 M74 96 H124 L74 152 H124" fill="none" stroke="#f0f6fc" stroke-width="4"
+          stroke-linecap="square" stroke-linejoin="miter"
+          stroke-dasharray="336" stroke-dashoffset="0">
+      <animate attributeName="stroke-dashoffset" values="336;336;0"
+               keyTimes="0;0.22;1" dur="2.6s" calcMode="spline"
+               keySplines="0 0 1 1;0.55 0 0.2 1" fill="freeze"/>
+    </path>
+  </g>
+
+  <text class="s" x="252" y="126" font-size="46" font-weight="600" fill="#f0f6fc"
+        textLength="520" lengthAdjust="spacing">ABDULLAH ZARE</text>
+  <rect x="252" y="140" width="64" height="3" fill="#f0f6fc"/>
+  <text class="m" x="252" y="172" font-size="12.5" fill="#8b949e"
+        textLength="470" lengthAdjust="spacing">VIBE CODER / AI EXPLORER / PRODUCT BUILDER</text>
+
+  <text class="m" x="252" y="228" font-size="15" fill="#8b949e">&gt;</text>
+  <text class="m" x="272" y="228" font-size="15" fill="#e6edf3"
+        textLength="387.0" lengthAdjust="spacing" clip-path="url(#typed)">turning ai capability into working software</text>
+  <rect x="659.0" y="214" width="9.0" height="20" fill="#f0f6fc">
+    <animate attributeName="x" calcMode="discrete" dur="6.209s" repeatCount="indefinite"
+             values="272.00000;281.00000;290.00000;299.00000;308.00000;317.00000;326.00000;335.00000;344.00000;353.00000;362.00000;371.00000;380.00000;389.00000;398.00000;407.00000;416.00000;425.00000;434.00000;443.00000;452.00000;461.00000;470.00000;479.00000;488.00000;497.00000;506.00000;515.00000;524.00000;533.00000;542.00000;551.00000;560.00000;569.00000;578.00000;587.00000;596.00000;605.00000;614.00000;623.00000;632.00000;641.00000;650.00000;659.00000;650.00000;641.00000;632.00000;623.00000;614.00000;605.00000;596.00000;587.00000;578.00000;569.00000;560.00000;551.00000;542.00000;533.00000;524.00000;515.00000;506.00000;497.00000;488.00000;479.00000;470.00000;461.00000;452.00000;443.00000;434.00000;425.00000;416.00000;407.00000;398.00000;389.00000;380.00000;371.00000;362.00000;353.00000;344.00000;335.00000;326.00000;317.00000;308.00000;299.00000;290.00000;281.00000;272.00000;272.00000" keyTimes="0.00000;0.15220;0.15945;0.16669;0.17394;0.18119;0.18844;0.19568;0.20293;0.21018;0.21743;0.22467;0.23192;0.23917;0.24642;0.25366;0.26091;0.26816;0.27541;0.28265;0.28990;0.29715;0.30440;0.31164;0.31889;0.32614;0.33339;0.34063;0.34788;0.35513;0.36238;0.36962;0.37687;0.38412;0.39137;0.39861;0.40586;0.41311;0.42036;0.42761;0.43485;0.44210;0.44935;0.45660;0.73329;0.73619;0.73909;0.74199;0.74489;0.74779;0.75068;0.75358;0.75648;0.75938;0.76228;0.76518;0.76808;0.77098;0.77388;0.77678;0.77967;0.78257;0.78547;0.78837;0.79127;0.79417;0.79707;0.79997;0.80287;0.80577;0.80866;0.81156;0.81446;0.81736;0.82026;0.82316;0.82606;0.82896;0.83186;0.83476;0.83766;0.84055;0.84345;0.84635;0.84925;0.85215;0.85505;1.00000"/>
+    <animate attributeName="opacity" calcMode="discrete" values="1;1;0;0"
+             keyTimes="0;0.05;0.55;1" dur="1.15s" repeatCount="indefinite"/>
+  </rect>
+
+  <line x1="40" y1="278" x2="860" y2="278" stroke="#30363d" stroke-width="1" stroke-dasharray="1 7">
+    <animate attributeName="stroke-dashoffset" values="0;-80" dur="6s" repeatCount="indefinite"/>
+  </line>
+  <text class="m" x="40" y="296" font-size="9.5" letter-spacing="2" fill="#7d8590">FIG. 01 — IDENTITY MARK</text>
+  <text class="m" x="860" y="296" font-size="9.5" letter-spacing="2" fill="#7d8590" text-anchor="end">NATIVE SVG · SMIL MOTION</text>
+</svg>

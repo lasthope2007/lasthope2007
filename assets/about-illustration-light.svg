@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="t d">
+  <title id="t">System view illustration</title>
+  <desc id="d">Three stacked engineering layers feeding an AI node connected to API, UI and DB nodes.</desc>
+  <style>
+    .m { font-family: ui-monospace,'SFMono-Regular','SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
+    .s { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; }
+  </style>
+  <rect x="1.5" y="1.5" width="897" height="257" fill="none" stroke="#d8dee4" stroke-width="1"/>
+  <path d="M9 16 H23 M16 9 V23" stroke="#8c959f" stroke-width="1" fill="none"/>
+  <path d="M877 16 H891 M884 9 V23" stroke="#8c959f" stroke-width="1" fill="none"/>
+  <path d="M9 244 H23 M16 237 V251" stroke="#8c959f" stroke-width="1" fill="none"/>
+  <path d="M877 244 H891 M884 237 V251" stroke="#8c959f" stroke-width="1" fill="none"/>
+
+  <text class="m" x="40" y="34" font-size="10" letter-spacing="2.5" fill="#57606a">FIG. 02 — SYSTEM VIEW</text>
+  <text class="m" x="860" y="34" font-size="10" letter-spacing="2.5" fill="#57606a" text-anchor="end">03 LAYERS · 01 SPINE · 03 NODES</text>
+  <line x1="40" y1="46" x2="860" y2="46" stroke="#d8dee4" stroke-width="1"/>
+
+  <rect x="40" y="62" width="356" height="50" fill="none" stroke="#d8dee4" stroke-width="1"/>
+  <text class="m" x="56" y="90.5" font-size="9" letter-spacing="1.5" fill="#8c959f">01</text>
+  <text class="m" x="92" y="91.5" font-size="13" letter-spacing="1" fill="#0d1117">INTERFACE</text>
+  <rect x="362" y="84.5" width="5" height="5" fill="#0d1117" opacity="0.85"/><rect x="371" y="84.5" width="5" height="5" fill="#0d1117" opacity="0.55"/><rect x="380" y="84.5" width="5" height="5" fill="#0d1117" opacity="0.7"/>
+  <line x1="396" y1="87" x2="430" y2="87" stroke="#d8dee4" stroke-width="1"/>
+  <circle cx="430" cy="87" r="2.5" fill="#57606a"/>
+  <rect x="40" y="126" width="356" height="50" fill="none" stroke="#d8dee4" stroke-width="1"/>
+  <text class="m" x="56" y="154.5" font-size="9" letter-spacing="1.5" fill="#8c959f">02</text>
+  <text class="m" x="92" y="155.5" font-size="13" letter-spacing="1" fill="#0d1117">LOGIC &amp; SERVICES</text>
+  <rect x="362" y="148.5" width="5" height="5" fill="#0d1117" opacity="0.85"/><rect x="371" y="148.5" width="5" height="5" fill="#0d1117" opacity="0.55"/><rect x="380" y="148.5" width="5" height="5" fill="#0d1117" opacity="0.7"/>
+  <line x1="396" y1="151" x2="430" y2="151" stroke="#d8dee4" stroke-width="1"/>
+  <circle cx="430" cy="151" r="2.5" fill="#57606a"/>
+  <rect x="40" y="190" width="356" height="50" fill="none" stroke="#d8dee4" stroke-width="1"/>
+  <text class="m" x="56" y="218.5" font-size="9" letter-spacing="1.5" fill="#8c959f">03</text>
+  <text class="m" x="92" y="219.5" font-size="13" letter-spacing="1" fill="#0d1117">DATA &amp; MODELS</text>
+  <rect x="362" y="212.5" width="5" height="5" fill="#0d1117" opacity="0.85"/><rect x="371" y="212.5" width="5" height="5" fill="#0d1117" opacity="0.55"/><rect x="380" y="212.5" width="5" height="5" fill="#0d1117" opacity="0.7"/>
+  <line x1="396" y1="215" x2="430" y2="215" stroke="#d8dee4" stroke-width="1"/>
+  <circle cx="430" cy="215" r="2.5" fill="#57606a"/>
+  <line x1="430" y1="87" x2="430" y2="215" stroke="#d8dee4" stroke-width="1"/>
+  <line x1="430" y1="152" x2="578" y2="152" stroke="#d8dee4" stroke-width="1"/>
+  <circle cx="430" cy="152" r="2.5" fill="#0d1117">
+    <animateMotion path="M430 152 L578 152" dur="3.4s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <line x1="600" y1="152" x2="700" y2="104" stroke="#d8dee4" stroke-width="1"/>
+  <line x1="600" y1="152" x2="762" y2="152" stroke="#d8dee4" stroke-width="1"/>
+  <line x1="600" y1="152" x2="700" y2="200" stroke="#d8dee4" stroke-width="1"/>
+  <circle cx="600" cy="152" r="22" fill="none" stroke="#0d1117" stroke-width="1.5"/>
+  <circle cx="600" cy="152" r="22" fill="none" stroke="#0d1117" stroke-width="1" opacity="0.25">
+    <animate attributeName="r" values="22;36" dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.28;0" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <text class="m" x="600" y="156.5" font-size="12" letter-spacing="2" fill="#0d1117" text-anchor="middle">AI</text>
+  <circle cx="700" cy="104" r="14" fill="none" stroke="#57606a" stroke-width="1"/>
+  <text class="m" x="700" y="107.5" font-size="9" letter-spacing="1" fill="#57606a" text-anchor="middle">API</text>
+  <circle cx="762" cy="152" r="14" fill="none" stroke="#57606a" stroke-width="1"/>
+  <text class="m" x="762" y="155.5" font-size="9" letter-spacing="1" fill="#57606a" text-anchor="middle">UI</text>
+  <circle cx="700" cy="200" r="14" fill="none" stroke="#57606a" stroke-width="1"/>
+  <text class="m" x="700" y="203.5" font-size="9" letter-spacing="1" fill="#57606a" text-anchor="middle">DB</text>
+  <circle cx="619.8" cy="142.5" r="2.5" fill="#0d1117">
+    <animateMotion path="M619.8 142.5 L687.4 110.1" dur="3.2s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="622.0" cy="152.0" r="2.5" fill="#0d1117">
+    <animateMotion path="M622.0 152.0 L748.0 152.0" dur="3.8s" begin="0.9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="619.8" cy="161.5" r="2.5" fill="#0d1117">
+    <animateMotion path="M619.8 161.5 L687.4 193.9" dur="3.5s" begin="1.7s" repeatCount="indefinite"/>
+  </circle>
+
+  <text class="m" x="40" y="252" font-size="9.5" letter-spacing="2" fill="#8c959f">ABSTRACTION — NOT TO SCALE</text>
+  <text class="m" x="860" y="252" font-size="9.5" letter-spacing="2" fill="#8c959f" text-anchor="end">AZ / SYSTEMS</text>
+</svg>

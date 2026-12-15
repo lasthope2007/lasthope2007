@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="36" viewBox="0 0 900 36" role="img" aria-labelledby="t d">
+  <title id="t">Section divider</title>
+  <desc id="d">Animated dashed hairlines meeting a small diamond.</desc>
+  <style>
+    .m { font-family: ui-monospace,'SFMono-Regular','SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
+    .s { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; }
+  </style>
+  <line x1="40" y1="18" x2="434" y2="18" stroke="#6e7681" stroke-width="1" stroke-dasharray="1 7">
+    <animate attributeName="stroke-dashoffset" values="0;-64" dur="5s" repeatCount="indefinite"/>
+  </line>
+  <line x1="466" y1="18" x2="860" y2="18" stroke="#6e7681" stroke-width="1" stroke-dasharray="1 7">
+    <animate attributeName="stroke-dashoffset" values="0;64" dur="5s" repeatCount="indefinite"/>
+  </line>
+  <path d="M450 12 L456 18 L450 24 L444 18 Z" fill="none" stroke="#6e7681" stroke-width="1"/>
+  <line x1="40" y1="14" x2="40" y2="22" stroke="#6e7681" stroke-width="1"/>
+  <line x1="860" y1="14" x2="860" y2="22" stroke="#6e7681" stroke-width="1"/>
+</svg>
